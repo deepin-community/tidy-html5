@@ -11,3 +11,4 @@
 0011-Revert-Remove-unnecessary-AdjustConfig-logic.patch
 0012-Issue-697-Add-NOWRAP-to-print-of-pre-tag.patch
 0013-Issue-712-Make-global-attribute-dir-accept-auto-for-.patch
+CVE-2025-6496.patch
