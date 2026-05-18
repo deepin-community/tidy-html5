@@ -1,3 +1,10 @@
+tidy-html5 (2:5.6.0-11deepin1) unstable; urgency=medium
+
+  * Fix CVE-2025-6496, CVE-2025-6497, CVE-2025-6498: multiple
+    vulnerabilities in tidy-html5
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 18 May 2026 10:36:58 +0800
+
 tidy-html5 (2:5.6.0-11) unstable; urgency=medium
 
   * Rebuild for Ubuntu 20.04 LTS.
